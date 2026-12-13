@@ -1,0 +1,1175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Detailed interactive Class 12 CBSE Economics syllabus completion checklist — 13 chapters, Macroeconomics and Indian Economic Development, topic by topic.">
+<link rel="icon" href="data:,">
+<title>Class 12 CBSE Economics Syllabus Checklist</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05080a; --bg2:#081014; --card:rgba(13,22,26,.78); --card2:rgba(17,29,34,.9);
+  --line:rgba(148,210,199,.16); --line2:rgba(148,210,199,.32);
+  --ink:#eef7f3; --muted:#a7bcb4; --faint:#7d938a;
+  --teal:#2ee6b8; --teal2:#19b8d6; --violet:#9b7bff; --gold:#ffc94d; --rose:#ff7a9c;
+  --radius:20px; --dock-h:58px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  line-height:1.5; overflow-x:hidden;
+  padding-bottom:calc(var(--dock-h) + 34px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+::selection{background:rgba(46,230,184,.35)}
+a{color:var(--teal)}
+button,input{font:inherit}
+button{min-height:40px;cursor:pointer}
+:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:8px}
+
+/* ---------- vgpu / motion-bits backdrop ---------- */
+#particles{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
+.aurora{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.aurora::before,.aurora::after{content:"";position:absolute;border-radius:50%;filter:blur(90px);opacity:.5}
+.aurora::before{width:62vw;height:62vw;min-width:420px;min-height:420px;left:-18vw;top:-26vw;
+  background:radial-gradient(circle at 35% 35%,rgba(46,230,184,.55),rgba(25,184,214,.18) 55%,transparent 72%);
+  animation:drift1 22s ease-in-out infinite alternate}
+.aurora::after{width:56vw;height:56vw;min-width:380px;min-height:380px;right:-16vw;top:8vh;
+  background:radial-gradient(circle at 60% 40%,rgba(155,123,255,.5),rgba(255,201,77,.14) 58%,transparent 74%);
+  animation:drift2 26s ease-in-out infinite alternate}
+@keyframes drift1{to{transform:translate(9vw,7vh) scale(1.12)}}
+@keyframes drift2{to{transform:translate(-8vw,10vh) scale(1.08)}}
+.grid-overlay{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background-image:linear-gradient(rgba(148,210,199,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,210,199,.045) 1px,transparent 1px);
+  background-size:54px 54px;
+  -webkit-mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%);
+          mask-image:radial-gradient(ellipse 90% 62% at 50% 0%,#000 30%,transparent 78%)}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto;padding:26px 18px 10px}
+
+/* ---------- hero ---------- */
+.hero{padding:22px 4px 8px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin:0 0 12px}
+h1{font-family:"Sora",sans-serif;font-size:clamp(2rem,5.6vw,3.55rem);line-height:1.06;font-weight:800;margin:0 0 14px;letter-spacing:-.02em;max-width:16ch}
+h1 .grad{background:linear-gradient(92deg,var(--teal),var(--teal2) 45%,var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lede{color:var(--muted);font-size:1.02rem;max-width:68ch;margin:0 0 8px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;color:var(--muted);font-size:.9rem}
+.legend b{color:var(--ink)}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:"JetBrains Mono",monospace;font-size:.68rem;font-weight:700;letter-spacing:.06em;
+  padding:2px 8px;border-radius:999px;vertical-align:2px;white-space:nowrap}
+.tag.e{color:#06251c;background:var(--teal)}
+.tag.s{color:var(--gold);border:1px solid rgba(255,201,77,.55);background:rgba(255,201,77,.08)}
+
+/* ---------- dashboard ---------- */
+.dash{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;backdrop-filter:blur(14px);position:relative;overflow:hidden}
+.dash::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(520px circle at var(--mx,18%) var(--my,0%),rgba(46,230,184,.13),transparent 62%)}
+.dash-top{display:flex;gap:26px;align-items:center;flex-wrap:wrap;position:relative}
+.ringbox{position:relative;width:148px;height:148px;flex:0 0 auto}
+.ringbox svg{transform:rotate(-90deg);width:100%;height:100%;display:block}
+.ring-bg{fill:none;stroke:rgba(148,210,199,.16);stroke-width:11}
+.ring-fg{fill:none;stroke:url(#ringGrad);stroke-width:11;stroke-linecap:round;transition:stroke-dashoffset .7s cubic-bezier(.22,1,.36,1)}
+.ring-label{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring-label .pct{font-family:"Sora",sans-serif;font-size:2.15rem;font-weight:800;line-height:1}
+.ring-label .cap{font-size:.72rem;color:var(--muted);letter-spacing:.12em;text-transform:uppercase;margin-top:5px}
+.stats{flex:1 1 420px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:rgba(5,10,12,.5);border:1px solid var(--line);border-radius:14px;padding:14px 15px}
+.stat .num{font-family:"JetBrains Mono",monospace;font-size:1.28rem;font-weight:700;line-height:1.15}
+.stat .lbl{color:var(--muted);font-size:.8rem;margin-top:4px}
+.bar-track{margin-top:20px;height:14px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;position:relative}
+.bar-fill{height:100%;width:0%;border-radius:999px;
+  background:linear-gradient(90deg,var(--teal),var(--teal2),var(--violet));
+  box-shadow:0 0 18px rgba(46,230,184,.55);transition:width .7s cubic-bezier(.22,1,.36,1)}
+.bar-note{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:var(--muted);font-size:.87rem;margin-top:9px}
+.bar-note strong{color:var(--ink)}
+
+/* ---------- toolbar ---------- */
+.toolbar{position:sticky;top:10px;z-index:20;margin-top:18px;background:rgba(7,14,17,.88);
+  border:1px solid var(--line);border-radius:16px;padding:12px;backdrop-filter:blur(16px)}
+.toolbar-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.search{flex:1 1 220px;display:flex;align-items:center;gap:9px;background:rgba(5,10,12,.65);
+  border:1px solid var(--line);border-radius:12px;padding:0 13px;min-height:44px}
+.search svg{flex:0 0 auto;opacity:.7}
+.search input{flex:1;min-width:0;background:none;border:0;color:var(--ink);min-height:42px;outline:none}
+.search input::placeholder{color:var(--faint)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button,.btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);
+  border-radius:999px;padding:8px 15px;font-weight:700;font-size:.88rem;transition:all .2s}
+.seg button:hover,.btn:hover{color:var(--ink);border-color:var(--line2)}
+.seg button[aria-pressed="true"]{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.danger{color:var(--rose);border-color:rgba(255,122,156,.4)}
+.btn.danger:hover{background:rgba(255,122,156,.12);color:#ffb3c6}
+.toolbar-row + .toolbar-row{margin-top:10px}
+.save-note{color:var(--faint);font-size:.83rem;margin:10px 2px 0}
+.save-note strong{color:var(--muted)}
+
+/* ---------- chapters ---------- */
+.chapter{margin-top:22px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  backdrop-filter:blur(12px);overflow:hidden;position:relative;scroll-margin-top:128px}
+.chapter::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;
+  background:radial-gradient(560px circle at var(--mx,50%) var(--my,0%),hsla(var(--hue,165),90%,62%,.12),transparent 62%)}
+.chapter:hover::before{opacity:1}
+.chapter.done{border-color:rgba(46,230,184,.55)}
+.ch-head{position:relative;padding:20px 22px 16px}
+.ch-head-main{display:flex;gap:16px;align-items:flex-start}
+.ch-num{font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.95rem;color:#06251c;
+  background:linear-gradient(140deg,hsl(var(--hue,165),88%,62%),hsl(calc(var(--hue,165) + 42),85%,58%));
+  width:46px;height:46px;border-radius:14px;display:flex;align-items:center;justify-content:center;flex:0 0 auto;
+  box-shadow:0 6px 22px hsla(var(--hue,165),90%,55%,.35)}
+.ch-titlebox{flex:1;min-width:0}
+.ch-titlebox h2{font-family:"Sora",sans-serif;font-size:clamp(1.25rem,3vw,1.6rem);margin:2px 0 5px;line-height:1.2;letter-spacing:-.01em}
+.ch-focus{color:var(--muted);font-size:.93rem;margin:0;max-width:72ch}
+.ch-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}
+.pill{font-family:"JetBrains Mono",monospace;font-size:.74rem;font-weight:700;color:var(--muted);
+  border:1px solid var(--line);border-radius:999px;padding:4px 11px;background:rgba(5,10,12,.45)}
+.pill b{color:var(--ink)}
+.pill.count{color:var(--teal);border-color:rgba(46,230,184,.45)}
+.ch-actions{display:flex;gap:7px;flex-wrap:wrap;flex:0 0 auto}
+.mini-btn{background:rgba(148,210,199,.07);color:var(--muted);border:1px solid var(--line);border-radius:999px;
+  padding:7px 13px;font-size:.82rem;font-weight:700;min-height:38px;transition:all .2s}
+.mini-btn:hover{color:var(--ink);border-color:var(--line2)}
+.ch-bar{height:8px;border-radius:999px;background:rgba(148,210,199,.13);overflow:hidden;margin-top:16px}
+.ch-bar-fill{height:100%;width:0%;border-radius:999px;transition:width .6s cubic-bezier(.22,1,.36,1);
+  background:linear-gradient(90deg,hsl(var(--hue,165),88%,58%),hsl(calc(var(--hue,165) + 42),85%,60%))}
+.ch-body{position:relative;padding:4px 22px 20px}
+.chapter.collapsed .ch-body{display:none}
+.group{margin-top:18px}
+.group h3{font-family:"Sora",sans-serif;font-size:.98rem;margin:0 0 4px;color:var(--ink);display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.group h3 .g-count{font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--faint);font-weight:700}
+.items{list-style:none;margin:6px 0 0;padding:0}
+.item label{display:flex;gap:12px;align-items:flex-start;padding:9px 10px;border-radius:11px;cursor:pointer;min-height:44px;transition:background .18s}
+.item label:hover{background:rgba(148,210,199,.06)}
+.item input[type="checkbox"]{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:23px;height:23px;margin-top:1px;
+  border:2px solid rgba(148,210,199,.5);border-radius:7px;background:rgba(5,10,12,.55);cursor:pointer;position:relative;transition:all .18s}
+.item input[type="checkbox"]:hover{border-color:var(--teal)}
+.item input[type="checkbox"]:checked{background:var(--teal);border-color:var(--teal);box-shadow:0 0 12px rgba(46,230,184,.5)}
+.item input[type="checkbox"]:checked::after{content:"";position:absolute;left:6px;top:2px;width:6px;height:12px;
+  border:solid #06251c;border-width:0 3px 3px 0;transform:rotate(43deg)}
+.item .txt{flex:1;color:#d9e8e1;font-size:.96rem}
+.item.done .txt{color:var(--faint);text-decoration:line-through;text-decoration-color:rgba(46,230,184,.65);text-decoration-thickness:1.5px}
+.item .tag{margin-top:3px}
+.empty{display:none;margin-top:22px;text-align:center;color:var(--muted);border:1px dashed var(--line2);
+  border-radius:var(--radius);padding:38px 20px;background:rgba(8,16,20,.6)}
+.empty.show{display:block}
+footer{color:var(--faint);font-size:.86rem;text-align:center;padding:30px 12px 6px;max-width:72ch;margin:0 auto}
+
+/* ---------- dock ---------- */
+.dock{position:fixed;left:50%;transform:translateX(-50%);z-index:30;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  width:min(760px,calc(100vw - 16px));display:flex;flex-wrap:wrap;gap:2px;padding:7px;
+  background:rgba(7,14,17,.9);border:1px solid var(--line2);border-radius:18px;backdrop-filter:blur(18px);
+  box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.dock button{flex:1 0 40px;min-width:40px;min-height:44px;border:0;border-radius:12px;background:transparent;color:var(--muted);
+  font-family:"JetBrains Mono",monospace;font-weight:700;font-size:.86rem;position:relative;transition:all .2s;padding:4px 0}
+.dock button:hover{color:var(--ink);background:rgba(148,210,199,.1)}
+.dock button.active{color:#06251c;background:var(--teal)}
+.dock button .dot{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);width:5px;height:5px;border-radius:50%;background:var(--gold);display:none}
+.dock button.partial .dot{display:block}
+.dock button.complete{color:var(--teal)}
+.dock button.complete.active{color:#06251c}
+
+/* ---------- modal + toast ---------- */
+.modal-back{position:fixed;inset:0;z-index:50;background:rgba(2,5,6,.72);backdrop-filter:blur(6px);
+  display:none;align-items:center;justify-content:center;padding:18px}
+.modal-back.show{display:flex}
+.modal{background:var(--card2);border:1px solid var(--line2);border-radius:18px;padding:24px;max-width:430px;width:100%}
+.modal h2{font-family:"Sora",sans-serif;margin:0 0 10px;font-size:1.25rem}
+.modal p{color:var(--muted);margin:0 0 20px}
+.modal-btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap}
+.btn.solid{background:var(--teal);color:#06251c;border-color:var(--teal)}
+.btn.solid-red{background:var(--rose);color:#2b0712;border-color:var(--rose)}
+.toast{position:fixed;left:50%;transform:translate(-50%,16px);z-index:60;opacity:0;pointer-events:none;
+  bottom:calc(var(--dock-h) + 26px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  background:rgba(9,20,23,.95);border:1px solid rgba(46,230,184,.5);color:var(--ink);
+  padding:11px 18px;border-radius:999px;font-weight:700;font-size:.9rem;transition:all .3s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:760px){
+  .wrap{padding:18px 12px 6px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .dash{padding:18px 15px}
+  .dash-top{justify-content:center}
+  .ringbox{width:128px;height:128px}
+  .ch-head{padding:17px 15px 13px}
+  .ch-body{padding:2px 12px 16px}
+  .ch-head-main{flex-wrap:wrap}
+  .ch-actions{width:100%}
+  .ch-actions .mini-btn{flex:1}
+  .item .txt{font-size:.93rem}
+  .toolbar{top:6px}
+  .chapter{scroll-margin-top:196px}
+  :root{--dock-h:104px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001s !important;transition-duration:.001s !important}
+  .reveal{opacity:1;transform:none}
+}
+@media print{
+  #particles,.aurora,.grid-overlay,.dock,.toolbar,.toast,.modal-back,.ch-actions{display:none !important}
+  body{background:#fff;color:#111;padding-bottom:0}
+  .chapter,.dash{background:#fff;border-color:#ccc;break-inside:avoid}
+  .chapter.collapsed .ch-body{display:block}
+  .item .txt,.ch-focus,.lede,.legend{color:#222}
+  h1 .grad{color:#111;-webkit-text-fill-color:#111}
+}
+</style>
+</head>
+<body>
+<canvas id="particles" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"></div>
+<div class="grid-overlay" aria-hidden="true"></div>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">CBSE Class 12 · Economics · Board Revision Tracker</p>
+    <h1>Tick the syllabus. <span class="grad">Own the paper.</span></h1>
+    <p class="lede">All 13 chapters of the current CBSE / NCERT Class 12 Economics syllabus in NCERT order — Part A Introductory Macroeconomics (40 marks) first, then Part B Indian Economic Development (40 marks) — broken into broad topics and detailed subtopics: concepts, definitions, formulas, diagrams, numericals, distinguishing points and case-based answers. Tick each subtopic only when you can recall, explain and apply it without looking.</p>
+    <div class="legend">
+      <span><span class="tag e">ESSENTIAL</span> <b>Board core</b> — finish these first, in every chapter.</span>
+      <span><span class="tag s">SUPPLEMENTARY</span> <b>Revision stretch</b> — extra distinctions, data points and drill work for full marks.</span>
+    </div>
+  </header>
+
+  <section class="dash reveal" id="dash" aria-label="Overall progress">
+    <div class="dash-top">
+      <div class="ringbox">
+        <svg width="148" height="148" viewBox="0 0 148 148" aria-hidden="true">
+          <defs>
+            <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#2ee6b8"/><stop offset="55%" stop-color="#19b8d6"/><stop offset="100%" stop-color="#9b7bff"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring-bg" cx="74" cy="74" r="62"></circle>
+          <circle class="ring-fg" id="ringFg" cx="74" cy="74" r="62"></circle>
+        </svg>
+        <div class="ring-label"><span class="pct" id="overallPct">0%</span><span class="cap">Complete</span></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num" id="statDone">0 / 0</div><div class="lbl">Subtopics completed</div></div>
+        <div class="stat"><div class="num" id="statEssential">0 / 0</div><div class="lbl">Essential subtopics done</div></div>
+        <div class="stat"><div class="num" id="statChapters">0 / 13</div><div class="lbl">Chapters fully finished</div></div>
+        <div class="stat"><div class="num" id="statTime">—</div><div class="lbl">Suggested study time left*</div></div>
+      </div>
+    </div>
+    <div class="bar-track" role="progressbar" aria-label="Overall syllabus completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="barTrack">
+      <div class="bar-fill" id="barFill"></div>
+    </div>
+    <div class="bar-note">
+      <span id="barMsg"><strong>Start with Chapter 1.</strong> One honest tick at a time.</span>
+      <span>*First-pass estimate: NCERT + examples + PYQs. Revision rounds run far faster.</span>
+    </div>
+  </section>
+
+  <div class="toolbar" role="region" aria-label="Checklist controls">
+    <div class="toolbar-row">
+      <label class="search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#a7bcb4" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+        <input type="search" id="searchInput" placeholder="Search a topic — e.g. multiplier, CRR, Green Revolution…" aria-label="Search subtopics">
+      </label>
+      <div class="seg" id="filterSeg" role="group" aria-label="Filter subtopics">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="E" aria-pressed="false">Essential</button>
+        <button type="button" data-filter="S" aria-pressed="false">Supplementary</button>
+        <button type="button" data-filter="remaining" aria-pressed="false">Remaining</button>
+        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+    </div>
+    <div class="toolbar-row">
+      <button type="button" class="btn" id="expandBtn">Expand all</button>
+      <button type="button" class="btn" id="collapseBtn">Collapse all</button>
+      <button type="button" class="btn" id="exportBtn">Export progress</button>
+      <button type="button" class="btn" id="importBtn">Import progress</button>
+      <input type="file" id="importFile" accept="application/json,.json" hidden>
+      <button type="button" class="btn" id="copyBtn">Copy summary</button>
+      <button type="button" class="btn danger" id="resetBtn">Reset progress</button>
+    </div>
+    <p class="save-note"><strong>Your ticks auto-save</strong> in this browser and come back when you reload. Use <strong>Export progress</strong> to back them up or move them to another device, and <strong>Import progress</strong> to restore that file anywhere.</p>
+  </div>
+
+  <main id="chapters"></main>
+  <div class="empty" id="emptyState">
+    <p style="margin:0 0 6px;font-weight:800;color:var(--ink)">Nothing matches that filter.</p>
+    <p style="margin:0">Try a different search word, or switch the filter back to “All”.</p>
+  </div>
+
+  <footer>
+    Built on the current rationalised NCERT Introductory Macroeconomics and Indian Economic Development textbooks and the CBSE syllabus — deleted chapters (Poverty, Infrastructure) and out-of-syllabus topics are excluded.
+    Macroeconomics chapter marks are the official CBSE unit marks; Indian Economic Development chapter marks are an approximate split of the unit marks (Unit 6 = 12, Unit 7 = 20, Unit 8 = 8), summing to the 80-mark theory paper, and can shift slightly year to year.
+    Suggested times assume a first proper pass with NCERT examples, in-text questions, exercises and previous-year questions.
+  </footer>
+</div>
+
+<nav class="dock" id="dock" aria-label="Jump to chapter"></nav>
+
+<div class="modal-back" id="resetModal" role="dialog" aria-modal="true" aria-labelledby="resetTitle">
+  <div class="modal">
+    <h2 id="resetTitle">Reset all progress?</h2>
+    <p id="resetText">Every tick in all 13 chapters will be cleared. Export your progress first if you want a backup.</p>
+    <div class="modal-btns">
+      <button type="button" class="btn" id="resetCancel">Keep my ticks</button>
+      <button type="button" class="btn solid-red" id="resetConfirm">Yes, reset everything</button>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+"use strict";
+/* E = Essential (board core) · S = Supplementary (revision stretch) */
+var CHAPTERS = [
+{title:"National Income Accounting", time:"12–14 hrs", hours:13, marks:10, hue:165,
+ focus:"Part A · Introductory Macroeconomics (Unit 1, 10 marks). The numerical backbone of Macro — basic concepts, circular flow, the three methods of measuring national income, aggregates and GDP deflator.",
+ groups:[
+  {name:"Introduction & basic concepts", items:[
+   ["Macroeconomics vs microeconomics — meaning, scope and examples of each","E"],
+   ["Four sectors of the economy: households, firms, government, rest of the world — role of each","E"],
+   ["Consumption goods vs capital goods — meaning, examples, why capital goods are final goods","E"],
+   ["Final goods vs intermediate goods — basis of classification is end use, not the good itself","E"],
+   ["Classifying given items as final / intermediate with reason (machine, flour, car, milk, investment)","E"],
+   ["Stocks vs flows — meaning, examples (wealth/income, capital/investment, population/births)","E"],
+   ["Gross investment and depreciation (consumption of fixed capital) — gross vs net","E"],
+   ["Net factor income from abroad (NFIA) = factor income earned from abroad − paid abroad","E"],
+   ["Net indirect taxes = indirect taxes − subsidies; transfer payments and why they are excluded","E"],
+   ["Domestic territory / normal resident — meaning used in GDP vs GNP questions","S"]]},
+  {name:"Circular flow of income", items:[
+   ["Two-sector circular flow diagram — real flow vs money flow, correctly labelled","E"],
+   ["Why aggregate expenditure = aggregate income = value of output in the two-sector model","E"],
+   ["Leakages and injections in the circular flow (savings, taxes, imports / investment, govt spending, exports)","S"]]},
+  {name:"Value added (product) method", items:[
+   ["Value added = value of output − intermediate consumption; GDP = Σ value added of all producing units","E"],
+   ["Value of output = price × quantity; change in stock = closing stock − opening stock","E"],
+   ["Precautions: avoid double counting, include own-account production & imputed rent, exclude second-hand goods","E"],
+   ["Numericals: value added / GDPmp / NNPfc from a table of firms and sectors","E"]]},
+  {name:"Expenditure method", items:[
+   ["GDPmp = C + I + G + (X − M) — private final consumption, gross domestic capital formation, govt final consumption, net exports","E"],
+   ["Gross domestic capital formation = gross fixed capital formation + change in stock","E"],
+   ["Precautions: exclude intermediate & second-hand expenditure, transfer payments, purchase of shares/bonds","E"],
+   ["Numericals: national income by expenditure method, identifying which items enter / are excluded","E"]]},
+  {name:"Income method", items:[
+   ["NDPfc = compensation of employees + rent + interest + profit + mixed income of self-employed","E"],
+   ["Compensation of employees — wages/salary in cash & kind, employers’ contribution to social security","E"],
+   ["Operating surplus = rent + interest + profit (dividend + corporate tax + undistributed profit)","E"],
+   ["Precautions: exclude transfer income, windfall gains, corporation tax double counting, income from illegal activities","E"],
+   ["Numericals: national income by income method from a list of factor payments","E"]]},
+  {name:"Aggregates, market price & factor cost", items:[
+   ["GDP, GNP, NDP, NNP — formulas: GNP = GDP + NFIA; Net = Gross − depreciation","E"],
+   ["National income = NNP at factor cost — converting any aggregate to NNPfc step by step","E"],
+   ["Market price → factor cost: FC = MP − net indirect taxes (and reverse)","E"],
+   ["Conversion numericals mixing depreciation, NFIA and net indirect taxes in one question","E"],
+   ["Green GNP / sustainable national income idea in one paragraph","S"],
+   ["Which aggregate is best for which purpose (domestic production, national welfare, per capita income)","S"]]},
+  {name:"Real GDP, nominal GDP & welfare", items:[
+   ["Nominal GDP vs real GDP — current prices vs base-year prices, with example","E"],
+   ["GDP deflator = (Nominal GDP / Real GDP) × 100 — meaning and numericals","E"],
+   ["GDP and welfare: limitations — distribution of income, non-monetary exchanges, externalities, composition of GDP","E"],
+   ["Real GDP as better indicator of growth; per capita real GDP and standard of living","E"],
+   ["Assertion–reason / case-based questions on GDP, deflator and welfare","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise + in-text numericals — full set, all three methods","S"],
+   ["Previous-year questions: method numericals, final/intermediate classification, GDP & welfare","S"],
+   ["One-page formula card: aggregates, MP↔FC, deflator, precautions of all three methods","S"]]}]},
+{title:"Money and Banking", time:"7–8 hrs", hours:8, marks:6, hue:195,
+ focus:"Part A · Introductory Macroeconomics (Unit 2, 6 marks). Functions and supply of money, credit creation by commercial banks, and the RBI’s tools to control credit.",
+ groups:[
+  {name:"Money — meaning & functions", items:[
+   ["Barter system and its drawbacks — double coincidence of wants, lack of common measure, store of value","E"],
+   ["Money — definition; primary functions: medium of exchange, measure of value","E"],
+   ["Secondary functions: store of value, standard of deferred payments; transfer of value","E"],
+   ["Legal tender money vs fiduciary money; fiat money; full-bodied vs credit money","E"],
+   ["How money solves the problems of barter — point-wise answer","E"]]},
+  {name:"Supply of money", items:[
+   ["Money supply meaning; M1 = currency held by public + net demand deposits + other deposits with RBI","E"],
+   ["Demand deposits vs time deposits — why only demand deposits enter M1","E"],
+   ["High-powered money / reserve money and its relation with money supply","S"],
+   ["Who issues what: coins & ₹1 note (Govt of India), currency notes (RBI)","S"]]},
+  {name:"Commercial banks & credit creation", items:[
+   ["Commercial bank — meaning and main functions (accept deposits, advance loans, agency & utility functions)","E"],
+   ["Credit creation process — round-by-round table with a given LRR (e.g. 20% → deposits multiply 5×)","E"],
+   ["Legal reserve ratio (LRR) = CRR + SLR; money multiplier = 1 / LRR","E"],
+   ["Total deposits = initial deposits × money multiplier; total loans = total deposits − reserves","E"],
+   ["Limits to credit creation: LRR, cash drain, availability of borrowers, RBI policy","E"],
+   ["Numericals: multiplier, total deposits / credit created from initial deposit and LRR","E"]]},
+  {name:"Central bank (RBI) & its functions", items:[
+   ["Central bank vs commercial banks — at least four distinguishing points","E"],
+   ["Bank of issue — monopoly of note issue and its advantages","E"],
+   ["Government’s bank — banker, agent and adviser to the government","E"],
+   ["Banker’s bank — custodian of reserves, clearing house, lender of last resort","E"],
+   ["Controller of credit and custodian of foreign exchange reserves","E"]]},
+  {name:"Monetary policy — controlling credit", items:[
+   ["Bank rate and repo rate — meaning, how raising them contracts credit","E"],
+   ["Reverse repo rate — meaning and opposite working vs repo rate","E"],
+   ["CRR and SLR — meaning, difference, effect of raising / lowering on lending capacity","E"],
+   ["Open market operations — sale / purchase of securities and effect on money supply","E"],
+   ["Margin requirement, moral suasion and selective credit controls (qualitative tools)","E"],
+   ["Which tool to use in inflation vs deflation — full chain: tool → money supply → AD → price level","E"],
+   ["Demand deposits are money: cheque facility, why banks create money but not wealth","S"],
+   ["Case-based questions: RBI action in a given inflation / deflation situation with reason","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set, especially credit creation and policy tools","S"],
+   ["Previous-year questions: CRR/SLR/repo distinctions, multiplier numericals, RBI functions","S"],
+   ["One-page card: M1, multiplier, every monetary tool with inflation / deflation direction","S"]]}]},
+{title:"Determination of Income and Employment", time:"12–14 hrs", hours:13, marks:12, hue:265,
+ focus:"Part A · Introductory Macroeconomics (Unit 3, 12 marks). The highest-weight Macro unit — AD, consumption & saving functions, equilibrium output, multiplier, excess and deficient demand.",
+ groups:[
+  {name:"Aggregate demand & its components", items:[
+   ["Aggregate demand (AD) meaning; AD = C + I in the two-sector model (ex-ante)","E"],
+   ["Aggregate supply (AS) = national income Y; AS curve is the 45° line — why","E"],
+   ["Consumption function C = C̄ + bY — autonomous consumption C̄ and MPC (b) explained","E"],
+   ["Consumption curve diagram: intercept, slope, break-even point where C = Y","E"],
+   ["Investment: autonomous vs induced; ex-ante vs ex-post saving and investment","E"]]},
+  {name:"Propensities to consume & save", items:[
+   ["APC = C/Y and APS = S/Y; APC + APS = 1; behaviour as income rises","E"],
+   ["MPC = ΔC/ΔY and MPS = ΔS/ΔY; MPC + MPS = 1; range of MPC (0 to 1)","E"],
+   ["Saving function S = −C̄ + (1 − b)Y — derivation from Y = C + S and its diagram","E"],
+   ["Dissaving, break-even income, and why APS can be negative but MPC cannot exceed 1","E"],
+   ["Table numericals: complete C, S, APC, APS, MPC, MPS from given income data","E"]]},
+  {name:"Equilibrium output", items:[
+   ["Equilibrium condition AD = AS (C + I = Y) — diagram with consumption + investment curve","E"],
+   ["Equilibrium condition S = I — diagram and why both conditions give the same income","E"],
+   ["Adjustment mechanism: AD > AS → inventories fall → output rises (and reverse), step by step","E"],
+   ["Numericals: equilibrium income from C = C̄ + bY and given I (Y = (C̄ + I)/(1 − b))","E"],
+   ["Numericals: equilibrium from saving function S = −C̄ + (1−b)Y set equal to I","E"],
+   ["Full employment and involuntary unemployment — meaning; equilibrium can occur below full employment","E"]]},
+  {name:"Investment multiplier", items:[
+   ["Multiplier k = ΔY/ΔI = 1/(1 − MPC) = 1/MPS — derivation","E"],
+   ["Multiplier mechanism: round-by-round table of income–consumption–saving (MPC = 0.8 type)","E"],
+   ["Direct relation with MPC, inverse with MPS; value of k when MPC = 0 or 1","E"],
+   ["Numericals: change in income from change in investment and vice versa","E"],
+   ["Paradox of thrift — meaning in one paragraph","S"]]},
+  {name:"Excess & deficient demand", items:[
+   ["Excess demand — meaning, inflationary gap diagram, causes and consequences (inflation)","E"],
+   ["Deficient demand — meaning, deflationary gap diagram, causes and consequences (unemployment)","E"],
+   ["Correcting excess demand: fiscal measures (taxes ↑, govt expenditure ↓) and monetary measures","E"],
+   ["Correcting deficient demand: fiscal measures (taxes ↓, govt expenditure ↑) and monetary measures","E"],
+   ["Distinguishing excess vs deficient demand; inflationary vs deflationary gap numericals from diagrams","E"],
+   ["Case-based questions: identify the situation and suggest measures with the full chain","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set, all diagrams redrawn from memory","S"],
+   ["Previous-year questions: equilibrium & multiplier numericals, gap diagrams, measures","S"],
+   ["One-page card: C and S functions, propensities, k formulas, gap diagrams","S"]]}]},
+{title:"Government Budget and the Economy", time:"6–7 hrs", hours:7, marks:6, hue:320,
+ focus:"Part A · Introductory Macroeconomics (Unit 4, 6 marks). Budget receipts and expenditure, objectives of the budget, and the three deficit measures with numericals.",
+ groups:[
+  {name:"Meaning & objectives", items:[
+   ["Government budget — meaning: annual statement of estimated receipts and expenditure","E"],
+   ["Objective: allocation of resources — public goods, correcting market failures","E"],
+   ["Objective: redistribution of income — progressive taxes and subsidies / welfare spending","E"],
+   ["Objective: economic stabilisation — fighting inflation and deflation through the budget","E"],
+   ["Objectives: economic growth and management of public enterprises","E"]]},
+  {name:"Revenue receipts & capital receipts", items:[
+   ["Revenue receipts — neither create liability nor reduce assets; tax and non-tax revenue","E"],
+   ["Direct tax vs indirect tax — meaning, examples (income tax, corporation tax / GST, customs), merits","E"],
+   ["Non-tax revenue: fees, fines, escheats, income from public enterprises, gifts & grants","E"],
+   ["Capital receipts — create liability or reduce assets: borrowings, disinvestment, recovery of loans","E"],
+   ["Distinguishing revenue vs capital receipts; classifying given items with reason","E"]]},
+  {name:"Revenue & capital expenditure", items:[
+   ["Revenue expenditure — neither creates assets nor reduces liability (salaries, subsidies, interest)","E"],
+   ["Capital expenditure — creates assets or reduces liability (roads, machinery, loan repayment)","E"],
+   ["Distinguishing revenue vs capital expenditure; classifying given items with reason","E"],
+   ["Total receipts = total expenditure identity; budget receipts exclude borrowings in deficit calculations","S"]]},
+  {name:"Types of budget & deficits", items:[
+   ["Balanced, surplus and deficit budget — meaning and when each is desirable","E"],
+   ["Revenue deficit = revenue expenditure − revenue receipts; implications (dissaving, borrowing for consumption)","E"],
+   ["Fiscal deficit = total expenditure − total receipts excluding borrowings (= borrowings); implications","E"],
+   ["Primary deficit = fiscal deficit − interest payments; what it shows about current borrowing","E"],
+   ["Measures to reduce fiscal / revenue deficit — raise revenue receipts, cut unproductive expenditure","E"],
+   ["Numericals: all three deficits from a given budget table (identify each item first)","E"],
+   ["GST as indirect tax in the budget; progressive taxation and redistribution link","S"],
+   ["Case-based / assertion–reason questions on deficits and budget objectives","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set, especially deficit numericals","S"],
+   ["Previous-year questions: classification of receipts/expenditure, deficit implications","S"],
+   ["One-page card: receipt–expenditure classification tree + three deficit formulas","S"]]}]},
+{title:"Open Economy Macroeconomics — Balance of Payments", time:"7–8 hrs", hours:8, marks:6, hue:25,
+ focus:"Part A · Introductory Macroeconomics (Unit 5, 6 marks). BoP accounts, foreign exchange rate determination, and fixed vs flexible vs managed floating systems.",
+ groups:[
+  {name:"Balance of payments — meaning & components", items:[
+   ["Balance of payments (BoP) — meaning: systematic record of all economic transactions with rest of world","E"],
+   ["Current account: visible trade (goods), invisible trade (services, income), unilateral transfers","E"],
+   ["Capital account: FDI, FII / portfolio investment, external borrowings, NRI deposits, loans","E"],
+   ["Autonomous vs accommodating transactions — above-the-line vs below-the-line items","E"],
+   ["Classifying given transactions into current / capital account with reason (exam favourite)","E"],
+   ["Balance of trade vs balance of payments — at least three distinguishing points","E"]]},
+  {name:"BoP surplus & deficit", items:[
+   ["BoP surplus and deficit — meaning in terms of autonomous receipts and payments","E"],
+   ["Why BoP always balances in accounting sense (accommodating transactions / reserve change)","E"],
+   ["Numericals: BoP deficit / surplus from current and capital account figures","E"],
+   ["Causes and correction of BoP deficit in brief (export promotion, import substitution, depreciation)","S"]]},
+  {name:"Foreign exchange rate", items:[
+   ["Foreign exchange rate — meaning; spot rate; appreciation vs depreciation of currency","E"],
+   ["Effects of depreciation: exports cheaper, imports costlier — and reverse for appreciation","E"],
+   ["Devaluation vs depreciation — fixed-rate official action vs market-driven fall","E"],
+   ["Demand for foreign exchange: imports, foreign travel, investment abroad — downward sloping curve","E"],
+   ["Supply of foreign exchange: exports, remittances, FDI inflows — upward sloping curve","E"],
+   ["Determination of exchange rate diagram: demand–supply intersection; shifts and new equilibrium","E"],
+   ["Diagram questions: effect of rise in imports / exports / FDI on exchange rate","E"]]},
+  {name:"Exchange rate systems", items:[
+   ["Fixed exchange rate system — meaning, merits (stability, no speculation) and demerits (reserves, no autonomy)","E"],
+   ["Flexible (floating) exchange rate — meaning, merits (automatic BoP adjustment) and demerits (uncertainty, speculation)","E"],
+   ["Managed floating (dirty floating) — RBI intervention to limit fluctuations; India’s system","E"],
+   ["FDI vs FII (portfolio investment) — meaning, stability and which India prefers","E"],
+   ["Distinguishing fixed vs flexible exchange rate in a table","E"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set, especially transaction classification and diagrams","S"],
+   ["Previous-year questions: BoP components, appreciation/depreciation effects, managed floating","S"],
+   ["One-page card: current vs capital items list + exchange-rate diagram shifts","S"]]}]},
+{title:"Indian Economy on the Eve of Independence", time:"4–5 hrs", hours:5, marks:3, hue:45,
+ focus:"Part B · Indian Economic Development (Unit 6, 12 marks shared by Chapters 6–8). The colonial economy India inherited in 1947 — agriculture, industry, trade, demography and infrastructure.",
+ groups:[
+  {name:"Colonial economy — the big picture", items:[
+   ["Sole motive of British rule: raw-material supplier and market for British goods; drain of wealth idea","E"],
+   ["Low level of economic development: stagnant per capita income, widespread poverty","E"]]},
+  {name:"Agriculture under British rule", items:[
+   ["Stagnation of agriculture — causes: zamindari system, revenue settlement, lack of irrigation & technology","E"],
+   ["Zamindari system: intermediaries, rent collection, no incentive to improve land","E"],
+   ["Commercialisation of agriculture — cash crops for British industry, effect on food security","E"],
+   ["Low productivity, fragmentation of holdings, dependence on monsoon","E"]]},
+  {name:"Industry & foreign trade", items:[
+   ["De-industrialisation: decline of handicrafts — causes (machine goods, discriminatory tariffs, railways)","E"],
+   ["Lack of capital-goods industry; limited modern industry (cotton/jute textiles, TISCO 1907)","E"],
+   ["Foreign trade pattern: exporter of raw materials & foodgrains, importer of finished goods","E"],
+   ["Monopoly control of trade, Suez Canal opening effect, drain of wealth through trade","E"]]},
+  {name:"Demographic condition, occupation & infrastructure", items:[
+   ["Demographic profile: high birth & death rates, infant mortality, low life expectancy, low literacy","E"],
+   ["Occupational structure: ~70–75% in agriculture, low share of industry & services, regional variation","E"],
+   ["Infrastructure: railways (purpose & benefits), roads, ports, posts/telegraphs — built for colonial interests","E"],
+   ["Positive contributions of British rule: railways, ports, posts & telegraphs, monetary system — balanced view","S"],
+   ["Partition and its economic impact in brief: loss of jute/cotton areas, refugee burden","S"],
+   ["Key NCERT data points for answers (literacy ≈16%, life expectancy ≈32 years, IMR ≈218/1000)","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; 3/4/6-mark structured answers on agriculture & de-industrialisation","S"],
+   ["Previous-year questions + assertion–reason on the colonial economy","S"]]}]},
+{title:"Indian Economy 1950–1990", time:"8–9 hrs", hours:9, marks:5, hue:90,
+ focus:"Part B · Indian Economic Development (Unit 6, 12 marks shared by Chapters 6–8). Planning, land reforms, Green Revolution, industrial policy and import substitution.",
+ groups:[
+  {name:"Economic system & Five Year Plans", items:[
+   ["Mixed economy — why India chose it; role of public and private sectors","E"],
+   ["Planning Commission, Five Year Plans; common goals: growth, equity, modernisation, self-reliance","E"],
+   ["Each goal explained with example; why goals sometimes conflict","E"]]},
+  {name:"Agriculture: land reforms & Green Revolution", items:[
+   ["Land reforms: abolition of intermediaries, tenancy reforms, land ceilings — aims and achievements","E"],
+   ["Why land reforms succeeded only partially (loopholes, lack of records, political will)","E"],
+   ["Green Revolution: HYV seeds, fertilisers, irrigation, pesticides — first phase regions & crops","E"],
+   ["Benefits: food self-sufficiency, marketable surplus, buffer stock; limitations: regional & crop bias","E"],
+   ["Subsidies debate: need for small farmers vs burden on government finances","E"],
+   ["Marketable surplus meaning; how Green Revolution made India self-sufficient in foodgrains","S"]]},
+  {name:"Industry: IPR 1956, public sector & SSI", items:[
+   ["Industrial Policy Resolution 1956 — Schedule A/B/C industries, licensing system","E"],
+   ["Role of public sector: capital goods, infrastructure, regional balance, employment","E"],
+   ["Problems of public sector: inefficiency, losses, political interference","E"],
+   ["Small-scale industries (SSI): definition, role & importance — employment, equity, exports","E"],
+   ["Problems of SSI and policy support (reservation, credit, marketing)","S"]]},
+  {name:"Foreign trade: import substitution", items:[
+   ["Import substitution — meaning, tools: tariffs and quotas, infant-industry argument","E"],
+   ["Why India adopted inward-looking trade policy; its achievements and failures","E"],
+   ["Second Five Year Plan (Mahalanobis model): heavy-industry strategy in one paragraph","S"],
+   ["Public distribution system and price controls as equity measures of the planning era","S"],
+   ["Appraisal of 1950–90: growth rate, structural change, failures (poverty, unemployment, inefficiency)","E"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; structured answers on Green Revolution, IPR 1956, import substitution","S"],
+   ["Previous-year questions + case-based sets on planning goals and agriculture policy","S"]]}]},
+{title:"Liberalisation, Privatisation and Globalisation: An Appraisal", time:"7–8 hrs", hours:8, marks:4, hue:130,
+ focus:"Part B · Indian Economic Development (Unit 6, 12 marks shared by Chapters 6–8). The 1991 crisis and reforms, LPG appraisal, demonetisation and GST.",
+ groups:[
+  {name:"Background: the 1991 crisis", items:[
+   ["Causes of 1991 crisis: fiscal deficit, BoP crisis, inflation, Gulf War, fall in forex reserves","E"],
+   ["IMF/World Bank loan and conditionalities leading to New Economic Policy 1991","E"],
+   ["Stabilisation vs structural reform measures — meaning of each","E"]]},
+  {name:"Liberalisation", items:[
+   ["Liberalisation meaning; industrial sector reforms: delicensing, MRTP relaxation, reservation reduced","E"],
+   ["Financial sector reforms: RBI role change, private & foreign banks, capital market reforms","E"],
+   ["Tax reforms: direct tax reduction, indirect tax simplification; foreign-exchange reforms (FEMA, devaluation)","E"],
+   ["Trade & investment policy reforms: import licensing removed, tariff reduction, FDI liberalisation","E"]]},
+  {name:"Privatisation & globalisation", items:[
+   ["Privatisation meaning; disinvestment — meaning, purpose, Navratna/Maharatna status","E"],
+   ["Arguments for and against privatisation / disinvestment","E"],
+   ["Globalisation meaning; outsourcing — why India became a destination (low wages, skilled manpower)","E"],
+   ["WTO: establishment, purpose, India’s concerns (agriculture subsidies, market access)","E"]]},
+  {name:"Appraisal of LPG policies", items:[
+   ["Positive appraisal: higher GDP growth, forex reserves, services & IT growth, consumer choice","E"],
+   ["Negative appraisal: agriculture & industry slowdown, jobless growth, fiscal deficit, inequality","E"],
+   ["Sector-wise appraisal answer structure: agriculture, industry, services, employment, fiscal","E"]]},
+  {name:"Demonetisation & GST", items:[
+   ["Demonetisation (2016): concept, objectives — curbing black money, corruption, counterfeit notes, cashless economy","E"],
+   ["GST: concept, one nation one tax, input tax credit, benefits over earlier indirect taxes","E"],
+   ["GST structure: dual GST (CGST + SGST + IGST) and why input tax credit removes cascading","S"],
+   ["Outsourcing examples and why services exports grew after reforms","S"],
+   ["Assertion–reason / case questions on LPG, demonetisation and GST","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; appraisal answers with both sides balanced","S"],
+   ["Previous-year questions on 1991 reforms, outsourcing, WTO, GST","S"]]}]},
+{title:"Human Capital Formation in India", time:"6–7 hrs", hours:7, marks:5, hue:175,
+ focus:"Part B · Indian Economic Development (Unit 7, 20 marks shared by Chapters 9–12). How people become a resource, sources of human capital and growth of education in India.",
+ groups:[
+  {name:"How people become a resource", items:[
+   ["Human capital — meaning; how education, health, skills make people a resource","E"],
+   ["Sources: expenditure on education, health, on-the-job training, migration, information","E"],
+   ["Each source explained: how it raises productivity and earning capacity","E"],
+   ["Human capital vs physical capital — mobility, ownership, depreciation, separability","E"],
+   ["Human capital vs human development — means vs end, wider scope of human development","E"]]},
+  {name:"Role in economic development", items:[
+   ["Role of human capital: higher productivity, innovation, absorption of technology, life expectancy","E"],
+   ["Human capital and economic growth — two-way relationship with examples","E"],
+   ["Education as key source: individual earnings + social benefits (health, population control, equality)","E"]]},
+  {name:"Growth of education sector in India", items:[
+   ["Growth of education: literacy trends, primary → higher education expansion, enrolment","E"],
+   ["Government initiatives: RTE Act, Sarva Shiksha Abhiyan, mid-day meal, Rashtriya Madhyamik Shiksha Abhiyan","E"],
+   ["Problems: quality, access, gender & regional disparity, dropout, low higher-education enrolment","E"],
+   ["Education Commission (1964–66) recommendation: 6% of GDP on education; actual spending gap","E"],
+   ["Skill development initiatives and vocational education — need and gaps","S"],
+   ["Health infrastructure and human capital: hospitals, sanitation, clean drinking water as investment","S"],
+   ["Brain drain vs brain gain — migration of skilled Indians, remittances and return migration","S"],
+   ["Case-based / data questions on literacy, enrolment and education expenditure","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; distinction tables (human vs physical capital, capital vs development)","S"],
+   ["Previous-year questions on sources and role of human capital","S"]]}]},
+{title:"Rural Development", time:"6–7 hrs", hours:7, marks:5, hue:215,
+ focus:"Part B · Indian Economic Development (Unit 7, 20 marks shared by Chapters 9–12). Rural credit and marketing, cooperatives, diversification and organic farming.",
+ groups:[
+  {name:"Rural development — key issues", items:[
+   ["Rural development meaning; key issues: credit, marketing, infrastructure, human resources, poverty","E"],
+   ["Why rural development matters: majority population, agriculture dependence, disguised unemployment","E"]]},
+  {name:"Rural credit", items:[
+   ["Need for rural credit: long gestation, low savings, crop failures","E"],
+   ["Informal sources (moneylenders, traders) — exploitation and why farmers still depend on them","E"],
+   ["Formal sources: cooperatives, commercial banks, regional rural banks, NABARD — role of each","E"],
+   ["Self-help groups (SHGs) and micro-credit — how they help rural poor, especially women","E"],
+   ["Problems of rural banking: inadequate coverage, defaults, collateral","S"]]},
+  {name:"Agricultural marketing", items:[
+   ["Agricultural marketing — meaning; defects: middlemen, lack of storage/transport, distress sale","E"],
+   ["Measures: regulated markets, cooperative marketing, minimum support price (MSP), buffer stock / PDS","E"],
+   ["Emerging channels: direct sale (Apni Mandi), contract farming, e-marketing, retail chains","S"]]},
+  {name:"Diversification & organic farming", items:[
+   ["Agricultural diversification: crop pattern change + shift to non-farm activities — why needed","E"],
+   ["Non-farm activities: livestock, fisheries, horticulture, cottage industries, IT — contribution of each","E"],
+   ["Organic farming: meaning, benefits (soil, health, exports, cost) and limitations (yield, marketing, awareness)","E"],
+   ["Sikkim as organic-farming example; traditional knowledge in rural development","S"],
+   ["Rural infrastructure gaps: roads, electricity, irrigation, cold storage — effect on farm income","S"],
+   ["Sustainable development link: why diversification and organic farming support it","E"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; structured answers on credit, marketing and diversification","S"],
+   ["Previous-year / case-based questions on SHGs, cooperatives and organic farming","S"]]}]},
+{title:"Employment: Growth, Informalisation and Other Issues", time:"6–7 hrs", hours:7, marks:5, hue:255,
+ focus:"Part B · Indian Economic Development (Unit 7, 20 marks shared by Chapters 9–12). Workforce participation, formal vs informal sector, jobless growth and employment policies.",
+ groups:[
+  {name:"Workers & workforce participation", items:[
+   ["Worker, workforce and workforce participation rate (WPR) = workforce / population × 100","E"],
+   ["WPR differences: rural vs urban, male vs female — reasons for low female participation","E"],
+   ["Nature of employment: self-employed, regular salaried, casual wage labour — shares and trends","E"],
+   ["Casualisation of workforce — meaning and causes","E"]]},
+  {name:"Growth, sectoral change & informalisation", items:[
+   ["Employment growth vs GDP growth: jobless growth — meaning and evidence","E"],
+   ["Sectoral distribution of workforce: primary sector dominance vs GDP share — mismatch explained","E"],
+   ["Formal sector vs informal sector — meaning, features, job security and social security","E"],
+   ["Informalisation of workforce — causes and consequences; need for formalisation","E"],
+   ["Disguised unemployment in agriculture — meaning with example","E"]]},
+  {name:"Problems & policies", items:[
+   ["Employment problems: unemployment types, underemployment, low productivity, informal jobs","E"],
+   ["Government measures: MGNREGA (100 days guarantee), skill development, self-employment schemes","E"],
+   ["Direct vs indirect employment generation by government","S"],
+   ["Types of unemployment: disguised, seasonal, educated, structural — meaning and example of each","E"],
+   ["Formalisation measures: Jan Dhan accounts, EPF/ESI coverage, GST registration of small firms","S"],
+   ["Data / case-based questions: read WPR and sector tables, infer trends with reason","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; distinction formal vs informal, self-employed vs casual","S"],
+   ["Previous-year questions on jobless growth, informalisation and WPR","S"]]}]},
+{title:"Environment and Sustainable Development", time:"5–6 hrs", hours:6, marks:5, hue:295,
+ focus:"Part B · Indian Economic Development (Unit 7, 20 marks shared by Chapters 9–12). Functions of environment, causes of degradation, global warming and sustainable development strategies.",
+ groups:[
+  {name:"Environment — functions & crisis", items:[
+   ["Environment meaning; four functions: resource supply, waste assimilation, life support, aesthetic services","E"],
+   ["Carrying capacity and absorptive capacity — meaning; what happens when both are exceeded","E"],
+   ["Causes of environmental crisis: rising population, affluent consumption, industrialisation, urbanisation","E"],
+   ["Supply–demand reversal: earlier demand < supply of resources, now demand > regeneration rate","E"]]},
+  {name:"Global environmental issues", items:[
+   ["Global warming: greenhouse gases, causes and consequences (sea level, climate, agriculture)","E"],
+   ["Ozone depletion: CFCs, effects (UV radiation, skin cancer, crop damage), Montreal Protocol","E"],
+   ["India’s environmental crisis: land degradation, deforestation, water/air pollution, biodiversity loss","E"],
+   ["Chipko and Appiko movements — one-line significance","S"]]},
+  {name:"Sustainable development", items:[
+   ["Sustainable development meaning: needs of present without compromising future generations","E"],
+   ["Strategies: LPG/CNG in transport, wind power, solar energy, biogas, mini-hydel plants","E"],
+   ["Strategies: organic farming, public transport, traditional knowledge & practices","E"],
+   ["How each strategy reduces environmental degradation — answer-ready points","E"],
+   ["Government measures for environment: pollution control boards, afforestation, renewable-energy push","S"],
+   ["Paris Agreement and India’s climate commitments in one paragraph","S"],
+   ["Case-based questions: identify strategy / cause from a given situation","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; structured answers on crisis causes and strategies","S"],
+   ["Previous-year questions on global warming, ozone depletion, sustainable development","S"]]}]},
+{title:"Comparative Development Experiences of India and Its Neighbours", time:"7–8 hrs", hours:8, marks:8, hue:335,
+ focus:"Part B · Indian Economic Development (Unit 8, 8 marks). India, Pakistan and China compared — growth, demography, sectoral development and human development indicators.",
+ groups:[
+  {name:"Development paths of the three countries", items:[
+   ["Similar starting points: India & Pakistan independent 1947, China established 1949; all adopted planning","E"],
+   ["China: Great Leap Forward (1958), commune system, one-child policy — aims and effects","E"],
+   ["China’s reforms from 1978: agriculture, industry (SEZs), foreign trade — dual pricing, gradual opening","E"],
+   ["Pakistan: mixed economy, Green Revolution, denationalisation & deregulation in 1970s–80s","E"],
+   ["India’s path in comparison: mixed economy, 1991 reforms — timing difference vs China","E"]]},
+  {name:"Growth, demography & sectoral development", items:[
+   ["GDP growth comparison: China highest, India and Pakistan lower — reasons","E"],
+   ["Demographic indicators: population size/growth, density, urbanisation, sex ratio — comparison","E"],
+   ["Sectoral contribution to GDP vs employment in agriculture, industry, services — three-country comparison","E"],
+   ["Why China’s manufacturing and Pakistan’s services share differ from India’s pattern","E"]]},
+  {name:"Human development indicators", items:[
+   ["HDI-type indicators: life expectancy, infant & maternal mortality, literacy, poverty, sanitation","E"],
+   ["China ahead on most indicators; Pakistan ahead of India on poverty reduction / sanitation (NCERT tables)","E"],
+   ["Common successes: all three reduced poverty, raised literacy and life expectancy","E"],
+   ["Common failures: inequality, unemployment, environmental concerns, quality of services","E"],
+   ["Special Economic Zones (SEZs) in China — how they attracted FDI and boosted exports","E"],
+   ["Why Pakistan’s growth slowed: political instability, dependence on remittances & foreign aid","S"],
+   ["India’s services-led growth vs China’s manufacturing-led growth — contrast","E"],
+   ["Reading NCERT comparison tables and writing data-based answers (values change by year — use trend + reason)","S"]]},
+  {name:"Board drill", items:[
+   ["NCERT exercise — full set; three-country comparison table from memory","S"],
+   ["Previous-year / case-based questions on China reforms, GLF, sectoral shares and HDI","S"],
+   ["One-page card: timeline 1947/1949 → reforms, GLF, SEZ, one-child, denationalisation","S"]]}]}
+];
+
+/* ---------- state ---------- */
+var checked = {};           // id -> true (auto-saved to localStorage; export/import to move devices)
+var STORAGE_KEY = "class-12-cbse-economics-syllabus-checklist:checkedIds:v1";
+
+function saveProgress(){
+  try{
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Object.keys(checked).sort()));
+  }catch(e){ /* storage unavailable (e.g. private mode) — ticks still work for this session */ }
+}
+function clearSavedProgress(){
+  try{ window.localStorage.removeItem(STORAGE_KEY); }catch(e){}
+}
+function restoreProgress(){
+  var ids;
+  try{ ids = JSON.parse(window.localStorage.getItem(STORAGE_KEY) || "[]"); }
+  catch(e){ return; }
+  if(!Array.isArray(ids)) return;
+  checked = {};
+  ids.forEach(function(id){ if(itemEls[id]) checked[id] = true; });
+  Object.keys(itemEls).forEach(function(id){
+    var on = !!checked[id];
+    itemEls[id].input.checked = on;
+    itemEls[id].li.classList.toggle("done", on);
+  });
+}
+var filter = "all";
+var query = "";
+var totalItems = 0, totalEssential = 0;
+var chapterEls = [], itemEls = {};   // id -> {li, input, chapterIndex, type}
+var $ = function(id){ return document.getElementById(id); };
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;"); }
+
+function build(){
+  var main = $("chapters"), dock = $("dock");
+  CHAPTERS.forEach(function(ch, ci){
+    var chTotal = 0, chEss = 0;
+    ch.groups.forEach(function(g){ g.items.forEach(function(it){ chTotal++; if(it[1]==="E") chEss++; }); });
+    totalItems += chTotal; totalEssential += chEss;
+
+    var sec = document.createElement("section");
+    sec.className = "chapter";
+    sec.id = "chapter-" + (ci+1);
+    sec.style.setProperty("--hue", ch.hue);
+    sec.setAttribute("aria-label", "Chapter " + (ci+1) + ": " + ch.title);
+
+    var groupsHtml = "";
+    ch.groups.forEach(function(g, gi){
+      groupsHtml += '<div class="group" data-group="' + gi + '"><h3>' + esc(g.name) +
+        ' <span class="g-count" data-gcount></span></h3><ul class="items">';
+      g.items.forEach(function(it, ii){
+        var id = "c" + (ci+1) + "-g" + (gi+1) + "-i" + (ii+1);
+        groupsHtml += '<li class="item" data-id="' + id + '" data-type="' + it[1] + '">' +
+          '<label><input type="checkbox" id="' + id + '" aria-label="' + esc(it[0]) + '">' +
+          '<span class="txt">' + esc(it[0]) + '</span>' +
+          '<span class="tag ' + it[1].toLowerCase() + '">' + (it[1]==="E" ? "ESSENTIAL" : "SUPPLEMENTARY") + '</span>' +
+          '</label></li>';
+      });
+      groupsHtml += "</ul></div>";
+    });
+
+    sec.innerHTML =
+      '<div class="ch-head"><div class="ch-head-main">' +
+        '<div class="ch-num">' + String(ci+1).padStart(2,"0") + '</div>' +
+        '<div class="ch-titlebox"><h2>' + esc(ch.title) + '</h2><p class="ch-focus">' + esc(ch.focus) + '</p>' +
+        '<div class="ch-meta">' +
+          '<span class="pill">Suggested time <b>' + ch.time + '</b></span>' +
+          '<span class="pill">Board weightage <b>≈ ' + ch.marks + ' marks</b></span>' +
+          '<span class="pill"><b>' + chEss + '</b> essential · <b>' + (chTotal-chEss) + '</b> supplementary</span>' +
+          '<span class="pill count" data-chcount>0 / ' + chTotal + ' done · 0%</span>' +
+        '</div></div>' +
+        '<div class="ch-actions">' +
+          '<button type="button" class="mini-btn" data-act="toggle" aria-expanded="true">Collapse</button>' +
+          '<button type="button" class="mini-btn" data-act="all">Tick all</button>' +
+          '<button type="button" class="mini-btn" data-act="clear">Clear</button>' +
+        '</div>' +
+      '</div><div class="ch-bar"><div class="ch-bar-fill" data-chbar></div></div></div>' +
+      '<div class="ch-body">' + groupsHtml + '</div>';
+    main.appendChild(sec);
+    chapterEls.push({sec:sec, total:chTotal, essential:chEss, hours:ch.hours, title:ch.title});
+
+    var db = document.createElement("button");
+    db.type = "button";
+    db.innerHTML = (ci+1) + '<span class="dot"></span>';
+    db.title = "Chapter " + (ci+1) + ": " + ch.title;
+    db.setAttribute("aria-label", "Go to chapter " + (ci+1) + ": " + ch.title);
+    db.addEventListener("click", function(){
+      sec.classList.remove("collapsed");
+      syncToggleBtn(sec);
+      sec.scrollIntoView({behavior: reducedMotion() ? "auto" : "smooth", block:"start"});
+    });
+    dock.appendChild(db);
+    chapterEls[ci].dockBtn = db;
+
+    sec.querySelectorAll(".item").forEach(function(li){
+      var input = li.querySelector("input");
+      itemEls[li.dataset.id] = {li:li, input:input, chapter:ci, type:li.dataset.type,
+        text: li.querySelector(".txt").textContent.toLowerCase()};
+      input.addEventListener("change", function(){
+        if(input.checked) checked[li.dataset.id] = true; else delete checked[li.dataset.id];
+        li.classList.toggle("done", input.checked);
+        saveProgress();
+        update(); applyFilter();
+      });
+    });
+
+    sec.querySelector('[data-act="toggle"]').addEventListener("click", function(){
+      sec.classList.toggle("collapsed"); syncToggleBtn(sec);
+    });
+    sec.querySelector('[data-act="all"]').addEventListener("click", function(){ setChapter(ci, true); });
+    sec.querySelector('[data-act="clear"]').addEventListener("click", function(){ setChapter(ci, false); });
+
+    sec.addEventListener("pointermove", function(e){
+      var r = sec.getBoundingClientRect();
+      sec.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+      sec.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+    });
+  });
+}
+
+function syncToggleBtn(sec){
+  var btn = sec.querySelector('[data-act="toggle"]');
+  var collapsed = sec.classList.contains("collapsed");
+  btn.textContent = collapsed ? "Expand" : "Collapse";
+  btn.setAttribute("aria-expanded", String(!collapsed));
+}
+
+function setChapter(ci, value){
+  Object.keys(itemEls).forEach(function(id){
+    var rec = itemEls[id];
+    if(rec.chapter !== ci) return;
+    rec.input.checked = value;
+    rec.li.classList.toggle("done", value);
+    if(value) checked[id] = true; else delete checked[id];
+  });
+  saveProgress();
+  update(); applyFilter();
+  toast(value ? "Chapter " + (ci+1) + " fully ticked." : "Chapter " + (ci+1) + " cleared.");
+}
+
+function counts(){
+  var done = 0, essDone = 0, chaptersDone = 0, hoursLeft = 0;
+  var perChapter = chapterEls.map(function(){ return 0; });
+  Object.keys(checked).forEach(function(id){
+    var rec = itemEls[id]; if(!rec) return;
+    done++; perChapter[rec.chapter]++;
+    if(rec.type === "E") essDone++;
+  });
+  chapterEls.forEach(function(ch, ci){
+    if(perChapter[ci] === ch.total) chaptersDone++;
+    hoursLeft += ch.hours * (1 - perChapter[ci]/ch.total);
+  });
+  return {done:done, essDone:essDone, chaptersDone:chaptersDone, hoursLeft:hoursLeft, perChapter:perChapter};
+}
+
+var RING_C = 2 * Math.PI * 62;
+function update(){
+  var c = counts();
+  var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+  $("overallPct").textContent = pct + "%";
+  $("statDone").textContent = c.done + " / " + totalItems;
+  $("statEssential").textContent = c.essDone + " / " + totalEssential;
+  $("statChapters").textContent = c.chaptersDone + " / " + CHAPTERS.length;
+  $("statTime").textContent = c.hoursLeft < 0.5 ? "0 hrs" : "≈ " + Math.round(c.hoursLeft) + " hrs";
+  $("barFill").style.width = pct + "%";
+  $("barTrack").setAttribute("aria-valuenow", pct);
+  var ring = $("ringFg");
+  ring.style.strokeDasharray = RING_C;
+  ring.style.strokeDashoffset = RING_C * (1 - (totalItems ? c.done/totalItems : 0));
+
+  var msg;
+  if(c.done === 0) msg = "<strong>Start with Chapter 1.</strong> One honest tick at a time.";
+  else if(pct < 25) msg = "<strong>Momentum building.</strong> Keep the essential topics first in every chapter.";
+  else if(pct < 50) msg = "<strong>Quarter-plus done.</strong> Mix in previous-year questions as you finish each chapter.";
+  else if(pct < 75) msg = "<strong>Past halfway.</strong> Start timed revision of the early chapters alongside new ones.";
+  else if(pct < 100) msg = "<strong>Final stretch.</strong> Supplementary topics and full-paper mocks now.";
+  else msg = "<strong>Syllabus complete.</strong> Now it is only revision, PYQs and mock papers. Go get those marks.";
+  $("barMsg").innerHTML = msg;
+
+  chapterEls.forEach(function(ch, ci){
+    var d = c.perChapter[ci], p = Math.round(d/ch.total*100);
+    ch.sec.querySelector("[data-chcount]").textContent = d + " / " + ch.total + " done · " + p + "%";
+    ch.sec.querySelector("[data-chbar]").style.width = p + "%";
+    ch.sec.classList.toggle("done", d === ch.total);
+    ch.dockBtn.classList.toggle("complete", d === ch.total);
+    ch.dockBtn.classList.toggle("partial", d > 0 && d < ch.total);
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var items = g.querySelectorAll(".item"), gd = 0;
+      items.forEach(function(li){ if(checked[li.dataset.id]) gd++; });
+      g.querySelector("[data-gcount]").textContent = gd + "/" + items.length;
+    });
+  });
+}
+
+function applyFilter(){
+  var anyVisible = false;
+  chapterEls.forEach(function(ch){
+    var chVisible = false;
+    ch.sec.querySelectorAll(".group").forEach(function(g){
+      var gVisible = false;
+      g.querySelectorAll(".item").forEach(function(li){
+        var rec = itemEls[li.dataset.id];
+        var isDone = !!checked[li.dataset.id];
+        var show = true;
+        if(filter === "E" || filter === "S") show = rec.type === filter;
+        else if(filter === "remaining") show = !isDone;
+        else if(filter === "done") show = isDone;
+        if(show && query) show = rec.text.indexOf(query) !== -1;
+        li.style.display = show ? "" : "none";
+        if(show) gVisible = true;
+      });
+      g.style.display = gVisible ? "" : "none";
+      if(gVisible) chVisible = true;
+    });
+    ch.sec.style.display = chVisible ? "" : "none";
+    if(chVisible) anyVisible = true;
+  });
+  $("emptyState").classList.toggle("show", !anyVisible);
+}
+
+/* ---------- toast ---------- */
+var toastTimer = null;
+function toast(text){
+  var t = $("toast"); t.textContent = text; t.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ t.classList.remove("show"); }, 3200);
+}
+
+function reducedMotion(){
+  return window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+}
+
+/* ---------- controls ---------- */
+function wireControls(){
+  $("filterSeg").addEventListener("click", function(e){
+    var btn = e.target.closest("button[data-filter]"); if(!btn) return;
+    filter = btn.dataset.filter;
+    this.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-pressed", String(b === btn));
+    });
+    applyFilter();
+  });
+  $("searchInput").addEventListener("input", function(){
+    query = this.value.trim().toLowerCase(); applyFilter();
+  });
+  $("expandBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.remove("collapsed"); syncToggleBtn(ch.sec); });
+  });
+  $("collapseBtn").addEventListener("click", function(){
+    chapterEls.forEach(function(ch){ ch.sec.classList.add("collapsed"); syncToggleBtn(ch.sec); });
+    window.scrollTo({top:0, behavior: reducedMotion() ? "auto" : "smooth"});
+  });
+
+  var modal = $("resetModal");
+  $("resetBtn").addEventListener("click", function(){
+    var c = counts();
+    $("resetText").textContent = c.done === 0
+      ? "There are no ticks to clear yet — your checklist is already at zero."
+      : "All " + c.done + " ticked subtopics across the 13 chapters will be cleared, including the progress saved in this browser. Export your progress first if you want a backup.";
+    modal.classList.add("show");
+    $("resetCancel").focus();
+  });
+  $("resetCancel").addEventListener("click", function(){ modal.classList.remove("show"); });
+  modal.addEventListener("click", function(e){ if(e.target === modal) modal.classList.remove("show"); });
+  document.addEventListener("keydown", function(e){
+    if(e.key === "Escape") modal.classList.remove("show");
+  });
+  $("resetConfirm").addEventListener("click", function(){
+    checked = {};
+    clearSavedProgress();
+    Object.keys(itemEls).forEach(function(id){
+      itemEls[id].input.checked = false;
+      itemEls[id].li.classList.remove("done");
+    });
+    modal.classList.remove("show");
+    update(); applyFilter();
+    toast("Progress reset. Fresh start — Chapter 1 awaits.");
+  });
+
+  $("exportBtn").addEventListener("click", function(){
+    var c = counts();
+    var payload = {
+      app: "Class 12 CBSE Economics Syllabus Checklist",
+      exportedAt: new Date().toISOString(),
+      completed: c.done, total: totalItems,
+      percent: totalItems ? Math.round(c.done/totalItems*100) : 0,
+      checkedIds: Object.keys(checked).sort()
+    };
+    var blob = new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"});
+    var a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "economics-syllabus-progress.json";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
+    toast("Progress exported — " + c.done + " of " + totalItems + " subtopics saved to file.");
+  });
+
+  $("importBtn").addEventListener("click", function(){ $("importFile").click(); });
+  $("importFile").addEventListener("change", function(){
+    var file = this.files && this.files[0];
+    this.value = "";
+    if(!file) return;
+    var reader = new FileReader();
+    reader.onload = function(){
+      try{
+        var data = JSON.parse(reader.result);
+        var ids = Array.isArray(data) ? data : data.checkedIds;
+        if(!Array.isArray(ids)) throw new Error("bad file");
+        checked = {};
+        var applied = 0;
+        ids.forEach(function(id){ if(itemEls[id]){ checked[id] = true; applied++; } });
+        Object.keys(itemEls).forEach(function(id){
+          var on = !!checked[id];
+          itemEls[id].input.checked = on;
+          itemEls[id].li.classList.toggle("done", on);
+        });
+        saveProgress();
+        update(); applyFilter();
+        toast("Progress imported — " + applied + " subtopics ticked.");
+      }catch(err){
+        toast("That file could not be read. Import a progress file exported from this checklist.");
+      }
+    };
+    reader.readAsText(file);
+  });
+
+  $("copyBtn").addEventListener("click", function(){
+    var c = counts();
+    var pct = totalItems ? Math.round(c.done/totalItems*100) : 0;
+    var lines = ["Class 12 CBSE Economics — syllabus progress: " + pct + "% (" + c.done + "/" + totalItems + " subtopics, " +
+      c.essDone + "/" + totalEssential + " essential)"];
+    chapterEls.forEach(function(ch, ci){
+      lines.push((ci+1) + ". " + ch.title + " — " + c.perChapter[ci] + "/" + ch.total +
+        " (" + Math.round(c.perChapter[ci]/ch.total*100) + "%)");
+    });
+    var text = lines.join("\n");
+    function done(){ toast("Summary copied to clipboard."); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text); done(); });
+    } else { fallbackCopy(text); done(); }
+  });
+
+  var dash = $("dash");
+  dash.addEventListener("pointermove", function(e){
+    var r = dash.getBoundingClientRect();
+    dash.style.setProperty("--mx", ((e.clientX-r.left)/r.width*100) + "%");
+    dash.style.setProperty("--my", ((e.clientY-r.top)/r.height*100) + "%");
+  });
+}
+function fallbackCopy(text){
+  var ta = document.createElement("textarea");
+  ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+  document.body.appendChild(ta); ta.select();
+  try{ document.execCommand("copy"); }catch(e){}
+  ta.remove();
+}
+
+/* ---------- reveal + dock active state ---------- */
+function wireObservers(){
+  if(!("IntersectionObserver" in window) || reducedMotion()){
+    document.querySelectorAll(".reveal").forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.04});
+    document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
+  }
+  if("IntersectionObserver" in window){
+    var io2 = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          chapterEls.forEach(function(ch){
+            ch.dockBtn.classList.toggle("active", ch.sec === en.target);
+          });
+        }
+      });
+    }, {rootMargin: "-30% 0px -55% 0px"});
+    chapterEls.forEach(function(ch){ io2.observe(ch.sec); });
+  }
+}
+
+/* ---------- particle field (vgpu-style backdrop) ---------- */
+function particles(){
+  var canvas = $("particles"), ctx = canvas.getContext("2d");
+  if(!ctx) return;
+  var W, H, pts = [], raf = null;
+  var COLORS = ["46,230,184","25,184,214","155,123,255","255,201,77"];
+  function resize(){
+    W = canvas.width = window.innerWidth;
+    H = canvas.height = window.innerHeight;
+    var n = Math.min(110, Math.floor(W * H / 16000));
+    pts = [];
+    for(var i=0;i<n;i++){
+      pts.push({x:Math.random()*W, y:Math.random()*H,
+        vx:(Math.random()-.5)*.32, vy:(Math.random()-.5)*.32,
+        r:Math.random()*1.7+.5, c:COLORS[i%COLORS.length], a:Math.random()*.55+.2});
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){
+      var p = pts[i];
+      p.x += p.vx; p.y += p.vy;
+      if(p.x<0) p.x=W; if(p.x>W) p.x=0; if(p.y<0) p.y=H; if(p.y>H) p.y=0;
+      ctx.beginPath(); ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle = "rgba(" + p.c + "," + p.a + ")"; ctx.fill();
+    }
+    for(var a=0;a<pts.length;a++) for(var b=a+1;b<pts.length;b++){
+      var dx=pts[a].x-pts[b].x, dy=pts[a].y-pts[b].y, d=dx*dx+dy*dy;
+      if(d<12100){
+        ctx.beginPath(); ctx.moveTo(pts[a].x,pts[a].y); ctx.lineTo(pts[b].x,pts[b].y);
+        ctx.strokeStyle = "rgba(46,230,184," + (0.10*(1-d/12100)) + ")";
+        ctx.lineWidth = 1; ctx.stroke();
+      }
+    }
+    raf = requestAnimationFrame(draw);
+  }
+  resize();
+  window.addEventListener("resize", resize);
+  if(reducedMotion()){ draw(); cancelAnimationFrame(raf); return; }
+  draw();
+  document.addEventListener("visibilitychange", function(){
+    if(document.hidden){ cancelAnimationFrame(raf); raf=null; }
+    else if(!raf){ draw(); }
+  });
+}
+
+build();
+restoreProgress();
+wireControls();
+update();
+applyFilter();
+wireObservers();
+particles();
+</script>
+</body>
+</html>
